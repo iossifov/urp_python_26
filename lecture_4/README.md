@@ -1,3 +1,3 @@
 ## Python Programming and Jupyter Notebooks
 
-Lecture 4: Dataframe and Visulization I [![Open In Colab: Lecture 4, Dataframe](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iossifov/25e_urp/blob/main/lecture_4/4_dataframe.ipynb)
+Lecture 4: Dataframe and Visulization I [![Open In Colab: Lecture 4, Dataframe](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/iossifov/urp_python_26/blob/main/lecture_4/4_dataframe.ipynb)
