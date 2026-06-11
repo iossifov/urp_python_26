@@ -1,0 +1,17 @@
+# If don't have it you can install mamba following: 
+#    https://github.com/conda-forge/miniforge.
+# Then:
+# $ mamba env create -f conda_environment.yaml
+# $ mamba activate urp_python_26
+
+name: urp_python_26 
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python
+  - numpy
+  - pandas
+  - matplotlib
+  - jupyter
+  - ipython
